@@ -9,10 +9,11 @@ export default function Content() {
                 <h1>The Bright Future of Web 3.0?</h1>
                 <div>
                     <p className="mb-7 lg:max-w-[60ch]">We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. But is it really fulfilling its promise?</p>
-                    <button className="primary-btn">read more</button>
+                    <button className="primary-btn" aria-label='read more about the articles'>read more</button>
                 </div>
             </div>
         </div>
     )
 }
+
 
