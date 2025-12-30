@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  /* font */
+  --font-primary: "Inter", sans-serif;
+  /* Font sizes */
+  --text-t1: 56px;
+  --text-t2: 40px;
+  --text-t3: 32px;
+  --text-t4: 20px;
+  --text-t5: 18px;
+  --text-t6: 15px;
+
+  /* Color */
+  --color-grey300: #C5C6CE;
+  --color-grey200: #D8D8D8;
+  
+  --color-navy950:#00001A;
+  --color-navy600: #5E607A;
+
+  --color-gold400: #E9AA52;
+
+  --color-red500: #F15D51;
+  /* Spacing */
+  --spacing-mobile: 400px;
+  --spacing-tablet: 850px;
+  --spacing-desktop: 1240px;
+
+}
+
+body {
+  color: var(--color-navy600);
+  font-family: var(--font-primary);
+  font-size: var(--text-t6);
+  font-weight: 400;
+  line-height: 1.5;
+  background: white;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+
+  /*========== Typography ===========*/
+  h1 {
+    @apply text-t2 text-navy950 font-extrabold lg:text-t1 leading-[1.1]
+  }
+  h2 {
+    @apply text-t3 text-gold400 font-extrabold sm:text-t2
+  }
+  h3 {
+    @apply text-t4 text-white font-bold 
+  }
+  h4 {
+    @apply text-t5 text-navy950 font-extrabold
+  }
+  .list-title {
+    @apply text-t3 text-red500 font-bold
+  }
+
+  /*========== button ===========*/
+  .primary-btn,
+  .nav-style {
+    @apply cursor-pointer transition-colors duration-300
+  }
+
+  .primary-btn {
+    @apply py-3 px-6 bg-red500 tracking-[4px] uppercase text-navy950 font-bold
+  }
+  .primary-btn:hover,
+  .primary-btn:focus {
+    @apply bg-navy950 text-white
+  }
+
+  .nav-style:hover,
+  .nav-style:focus {
+    @apply text-red500
+  }
+
+
+  /*========== general layout ===========*/
+  .container-pro {
+    @apply max-w-mobile sm:max-w-tablet lg:max-w-desktop mx-auto px-4 
+  }
+
+  /*========== new-article ===========*/
+  .news-article {
+    @apply p-4 bg-navy950 flex flex-col gap-5 sm:px-9 sm:py-8 lg:p-6
+  }
+  
+  
+}
+
+
+
